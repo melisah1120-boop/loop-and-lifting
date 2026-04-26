@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loop & Lift</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <div id="installBanner" class="install-banner">
+      <span>Add Loop & Lift to your home screen for quick access.</span>
+      <button id="closeBanner">Got it</button>
+    </div>
+
+    <h1>Loop & Lift</h1>
+    <p class="tagline">Progress. Not Pressure.</p>
+
+    <section class="card">
+      <p class="label">Current task</p>
+      <h2 id="taskName">Drink Water</h2>
+      <div id="timer">02:00</div>
+
+      <div class="buttons">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="nextBtn">Next</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </section>
+
+    <section class="card">
+  <h3>Add a Task</h3>
+
+  <select id="taskSelect">
+    <option>Drink Water</option>
+    <option>Journal Pages</option>
+    <option>GitHub Project</option>
+    <option>Housework</option>
+    <option>Move / Stretch</option>
+    <option>Eat Something</option>
+    <option>Shower</option>
+    <option>Custom</option>
+  </select>
+
+  <input id="customTask" type="text" placeholder="Custom task name" />
+
+  <input id="taskMinutes" type="number" placeholder="Minutes" />
+
+  <button id="addTaskBtn">Add Task</button>
+</section>
+
+
+    <section class="task-list">
+      <h3>Today’s Loop</h3>
+      <ul id="taskList"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
